@@ -1,11 +1,10 @@
 # CW5 - Flutter Animations: Implicit & Explicit
 
 ## Group Information
-> **Group Number:** _(fill in your group number)_
 > **Members:**
-> - Member 1 - _(name / student ID)_
-> - Member 2 - _(name / student ID)_
-> - Member 3 - _(name / student ID)_
+> - Mustafa Shahzad – 22K-4166
+> - Umer Farooque – 22K-4216
+> - Abu Baker – 22K-4184
 
 ---
 
